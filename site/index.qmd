@@ -1,0 +1,65 @@
+---
+title: "{Name of Workshop}"
+description: "{brief description}"
+author:
+  - name: Nicole Harty, MPH
+    url: https://www.linkedin.com/in/nicoleharty/
+    affiliation: Nicole Harty Consulting, LLC; WE Public Health; Colorado Department of Public Health and Environment
+format: 
+  html:
+    theme: journal
+editor: visual
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Welcome!
+
+This is the website for the {Conference Name} *{Workshop Name}*.
+
+You'll learn about .....
+
+For the best experience, we suggest the following (none of the below are absolutely necessary!):
+
+- If available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).
+- To avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.
+- Please use a recent version of macOS or Windows - we have had issues with Linux.
+- We highly recommend you use the Google Chrome browser to access the RStudio Server training environment.
+
+{Sample language about recording and course content availability} *The entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course.*
+
+## Pre-work
+
+### Essential
+
+- Install the latest version of [Zoom](https://zoom.us/download).
+- Install the latest version of [Google Chrome](https://www.google.com/chrome/).
+- We may need to use Posit Cloud as a backup training environment. Please sign up for a free account [here](https://posit.cloud/).
+- We want to provide a welcoming and supportive learning environment for everyone. To help us do so, please take a look at our [code of conduct](https://events.linuxfoundation.org/r-medicine/attend/code-of-conduct/).
+
+### Optional (but highly recommended)
+
+- Install [R](https://cloud.r-project.org/) and [RStudio Desktop](https://rstudio.com/products/rstudio/download/) on your computer. We made videos with step by step instructions for installing these on macOS ([here](https://www.youtube.com/watch?v=GM88tYlEy_g)) or Windows ([here](https://www.youtube.com/watch?v=JRKmZK5-6aE)).
+- You may wish to download and/or print a copy of the course slides. PowerPoint slide decks are available [here](https://github.com/rsh52/intro-to-r-for-clinical-data-rmed2026/tree/main/slides).
+
+## After the course
+
+If you would like to practice with the materials from the course, go to the [GitHub repository](%7BURL%20to%20this%20workshop%20GitHub%20repository%7D), and click the green button labeled "Code" to download the repository as a .ZIP file.
+
+To install all the packages we used in the training environment, open RStudio and run the following command in the Console:
+
+```{r, eval = FALSE, echo = TRUE}
+install.packages(c(
+  # list all packages here in a comma-separated list
+))
+```
+
+## License
+
+All of the material in this GitHub repository is copyrighted under the [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) copyright to make the material easy to reuse. We encourage you to reuse it and adapt it for your own teaching as you like!
+
+## Acknowledgments {.appendix}
+
+This course draws from various sources, most notably {specific course}. This site was built using [Quarto](https://quarto.org/).

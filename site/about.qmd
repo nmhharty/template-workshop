@@ -1,0 +1,9 @@
+---
+title: "About"
+---
+
+## About the instructors
+
+![](images/nharty-headshot.png){style="float:right;padding: 0 0 0 10px;" fig-alt="Headshot of Nicole Harty" width="200"}
+
+[**Nicole Harty, MPH**](https://www.linkedin.com/in/nicoleharty/) (she/her) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes.
